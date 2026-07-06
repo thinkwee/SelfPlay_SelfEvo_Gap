@@ -1,0 +1,29 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*.so
+
+# macOS / editors
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Core dumps
+core
+core.*
+
+# Third-party upstream project (Absolute Zero Reasoner; see README)
+Absolute-Zero-Reasoner/
+*.zip
+
+# Regenerated data / results / logs (not tracked)
+epiplexity_data/
+result/
+runs/
+checkpoints/
+logs/
+*.log
+
+# Throwaway scratch scripts
+_tmp_*.py
